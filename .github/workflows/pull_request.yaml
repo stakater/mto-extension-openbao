@@ -13,6 +13,8 @@ on:
     paths-ignore:
       - '*.md'
       - 'docs/**'
+      - 'content/**'
+      - 'mkdocs.yml'
       - 'examples/**'
 
 jobs:
