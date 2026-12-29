@@ -21,6 +21,8 @@ Both publish to `oci://ghcr.io/stakater/charts`.
 
 **[charts/README.md](charts/README.md) is the real documentation** — how the pieces fit together, the workload annotation contract, and a section per feature (KV, Transit, PKI, SSO, ESO delivery).
 
+[content/](content/) is the published user guide: [stakater/mto-docs](https://github.com/stakater/mto-docs) merges it into the MTO docs site. Update it when a change alters what users see.
+
 ## Working on the charts
 
 ```bash
